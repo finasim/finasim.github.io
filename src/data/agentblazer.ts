@@ -8,17 +8,17 @@ import legend from "@/assets/badges/Agentblazer-Level-3-Legend.png";
 
 export const agentblazerBadges: AgentblazerBadge[] = [
   {
-    name: "Agentblazer Champion",
+    name: "Agentblazer Champion 2026",
     description: "Trailhead recognition for Agentforce skills — Level 1",
     badgeImage: champion,
   },
   {
-    name: "Agentblazer Innovator",
+    name: "Agentblazer Innovator 2026",
     description: "Trailhead recognition for Agentforce skills — Level 2",
     badgeImage: innovator,
   },
   {
-    name: "Agentblazer Legend",
+    name: "Agentblazer Legend 2026",
     description: "Trailhead recognition for Agentforce skills — Level 3",
     badgeImage: legend,
     // progress: LEGEND_PROGRESS,
